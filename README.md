@@ -1,5 +1,7 @@
 # ConsentPulse x402 · Website Tracking, Pre-Consent Cookie Leak & Consent Mode v2 Auditor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-consentpulse-x402-96811a1b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-consentpulse-x402-96811a1b)
+
 Zero-API-key GDPR pre-consent cookie leak detector, 22+ analytics/ad pixel inventory, CMP & Google Consent Mode v2 validator, and tailored JS patch generator with x402 Base USDC micropayments and Streamable HTTP / `stdio` MCP.
 
 ## Links
